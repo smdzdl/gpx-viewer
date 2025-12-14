@@ -1,0 +1,5 @@
+{
+  "name": "Copy of React GPX Viewer",
+  "description": "A robust, client-side GPX track viewer built with React and Leaflet. Features drag-and-drop upload, automatic track visualization, start/finish markers, and distance calculation.",
+  "requestFramePermissions": []
+}
